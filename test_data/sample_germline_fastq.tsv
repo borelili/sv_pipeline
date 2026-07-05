@@ -1,0 +1,2 @@
+sample_id	fastq1	fastq2
+G001	/path/to/G001_R1.fastq.gz	/path/to/G001_R2.fastq.gz

@@ -1,0 +1,2 @@
+event_name	gene_pair	gene_pair_as_given	cancer_type	actionable	evidence_level	frame_status	kinase_domain_retained	fusion_direction
+EML4--ALK rearrangement	ALK--EML4	EML4--ALK	NSCLC;lung	YES	Tier1	INFRAME	YES	5p_EML4_3p_ALK

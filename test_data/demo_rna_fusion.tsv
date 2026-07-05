@@ -1,0 +1,2 @@
+sample_id	fusion_name	left_gene	right_gene	junction_reads	caller_support
+DEMO001	EML4--ALK	EML4	ALK	25	STAR-Fusion;Arriba
